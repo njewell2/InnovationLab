@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>InnoLab Interactive Deck</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="control-panel">
+        <div class="brand-block">
+          <p class="eyebrow">CapTech — InnoLab</p>
+          <h1>Interactive Briefing</h1>
+          <p class="subtle">Let's do next together.</p>
+        </div>
+
+        <div class="control-group">
+          <label for="deck-select">Presentation Topic</label>
+          <select id="deck-select" aria-label="Choose a presentation topic"></select>
+        </div>
+
+        <div class="slide-list-wrap">
+          <p class="list-title">Agenda</p>
+          <ol id="slide-list" class="slide-list"></ol>
+        </div>
+
+        <div class="panel-footer">
+          <p class="hotkey-note">Use ← and → to navigate.</p>
+          <button id="notes-toggle" class="ghost-btn" type="button">Toggle Speaker Notes</button>
+        </div>
+      </aside>
+
+      <main class="stage" aria-live="polite">
+        <header class="stage-header">
+          <div class="meta-row">
+            <p id="deck-context" class="deck-context"></p>
+            <p id="slide-counter" class="slide-counter"></p>
+          </div>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+        </header>
+
+        <section id="slide-stage" class="slide-stage"></section>
+
+        <footer class="stage-footer">
+          <button id="prev-btn" class="nav-btn" type="button">Previous</button>
+          <button id="next-btn" class="nav-btn" type="button">Next</button>
+        </footer>
+      </main>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

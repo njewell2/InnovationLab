@@ -1,0 +1,645 @@
+/* ─── CapTech Brand Design System ───
+ *
+ * Brand audit source: captechconsulting.com (April 2026)
+ *
+ * Primary: Deep Navy #003057 — used in nav, hero backgrounds, headings
+ * Secondary: CapTech Teal #00A3AD — CTAs, accents, interactive highlights
+ * Warm Neutral: #F7F5F2 — soft section backgrounds (about, careers pages)
+ * White: #FFFFFF — card surfaces, main content areas
+ * Dark Text: #1A2B3C — body copy on light
+ * Light Text: #8A96A3 — secondary/muted
+ * On-Navy text: #FFFFFF / rgba(255,255,255,0.7)
+ *
+ * Patterns: navy sidebar/nav, bold hero headlines, section kicker labels
+ *   in uppercase, card grids, alternating light/navy sections,
+ *   generous whitespace, warm professional tone.
+ * ─────────────────────────────────────────── */
+
+:root {
+  /* CapTech brand palette */
+  --navy: #003057;
+  --navy-deep: #00203d;
+  --navy-mid: #0b4068;
+  --teal: #00a3ad;
+  --teal-hover: #00bfc9;
+  --teal-soft: rgba(0, 163, 173, 0.10);
+  --teal-glow: rgba(0, 163, 173, 0.22);
+
+  /* Surfaces — warm neutral inspired by CapTech section bgs */
+  --bg: #f7f5f2;
+  --surface: #ffffff;
+  --surface-warm: #faf8f5;
+  --divider: rgba(0, 48, 87, 0.08);
+  --divider-on-navy: rgba(255, 255, 255, 0.12);
+
+  /* Text */
+  --text-dark: #1a2b3c;
+  --text-body: #3d4f5f;
+  --text-muted: #8a96a3;
+  --text-on-navy: #ffffff;
+  --text-on-navy-muted: rgba(255, 255, 255, 0.65);
+
+  /* Depth */
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --shadow-sm: 0 1px 2px rgba(0, 48, 87, 0.06);
+  --shadow-md: 0 4px 14px rgba(0, 48, 87, 0.09);
+  --shadow-lg: 0 8px 30px rgba(0, 48, 87, 0.10);
+  --shadow-card: 0 2px 8px rgba(0, 48, 87, 0.06);
+
+  /* Motion */
+  --ease: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Helvetica, Arial, sans-serif;
+  color: var(--text-dark);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* ─── Layout ─── */
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  min-height: 100vh;
+}
+
+/* ─── Sidebar — CapTech navy nav pattern ─── */
+
+.control-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.4rem;
+  padding: 2rem 1.5rem 1.5rem;
+  background: var(--navy);
+  color: var(--text-on-navy);
+  overflow: hidden;
+}
+
+.brand-block {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--divider-on-navy);
+}
+
+.brand-block h1 {
+  margin: 0.35rem 0 0;
+  font-weight: 700;
+  line-height: 1.18;
+  font-size: 1.45rem;
+  letter-spacing: -0.02em;
+  color: var(--text-on-navy);
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--teal);
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.subtle {
+  margin: 0.35rem 0 0;
+  color: var(--text-on-navy-muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.hotkey-note {
+  margin: 0;
+  color: var(--text-on-navy-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+
+.control-group label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  font-size: 0.7rem;
+  color: var(--text-on-navy-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+#deck-select {
+  width: 100%;
+  border: 1px solid var(--divider-on-navy);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.65rem;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--text-on-navy);
+  font: inherit;
+  font-size: 0.88rem;
+  transition: border-color 200ms var(--ease-out), background 200ms var(--ease-out);
+  appearance: none;
+  -webkit-appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='rgba(255,255,255,0.5)'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.65rem center;
+  padding-right: 1.8rem;
+}
+
+#deck-select option {
+  background: var(--navy-deep);
+  color: var(--text-on-navy);
+}
+
+#deck-select:focus {
+  outline: none;
+  border-color: var(--teal);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.slide-list-wrap {
+  flex: 1;
+  overflow: auto;
+}
+
+.list-title {
+  margin: 0 0 0.55rem;
+  font-weight: 700;
+  font-size: 0.7rem;
+  color: var(--text-on-navy-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.slide-list {
+  display: grid;
+  gap: 2px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.slide-list li {
+  cursor: pointer;
+  color: var(--text-on-navy-muted);
+  line-height: 1.4;
+  font-size: 0.88rem;
+  padding: 0.5rem 0.7rem;
+  border-radius: var(--radius-sm);
+  transition: background 160ms var(--ease-out), color 160ms var(--ease-out);
+}
+
+.slide-list li:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-on-navy);
+}
+
+.slide-list li.active {
+  background: var(--teal);
+  color: #fff;
+  font-weight: 600;
+}
+
+.panel-footer {
+  display: grid;
+  gap: 0.55rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--divider-on-navy);
+}
+
+.ghost-btn {
+  border: 1px solid var(--divider-on-navy);
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-on-navy-muted);
+  padding: 0.48rem 0.85rem;
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 0.82rem;
+  cursor: pointer;
+  transition: background 160ms var(--ease-out), color 160ms var(--ease-out);
+}
+
+.ghost-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--text-on-navy);
+}
+
+/* ─── Main Stage ─── */
+
+.stage {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: 1.25rem;
+  padding: 1.75rem 2.25rem 1.5rem;
+  background: var(--bg);
+}
+
+.stage-header {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.meta-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.meta-row p {
+  margin: 0;
+}
+
+.progress-track {
+  height: 3px;
+  border-radius: 999px;
+  background: var(--divider);
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  width: 0;
+  border-radius: inherit;
+  background: var(--teal);
+  transition: width 380ms var(--ease);
+}
+
+/* ─── Slide Canvas ─── */
+
+.slide-stage {
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  border: 1px solid rgba(0, 48, 87, 0.06);
+  box-shadow: var(--shadow-lg);
+  padding: clamp(1.75rem, 3.5vw, 3.25rem);
+  display: grid;
+  align-content: start;
+  gap: 1.5rem;
+  overflow: auto;
+}
+
+.slide-surface {
+  opacity: 0;
+  transform: translateY(16px);
+  animation: stageIn 480ms var(--ease) forwards;
+}
+
+@keyframes stageIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ─── Slide Typography — CapTech bold headline style ─── */
+
+.slide-header h2 {
+  margin: 0;
+  font-weight: 700;
+  font-size: clamp(1.6rem, 3.2vw, 2.6rem);
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--navy);
+}
+
+.slide-header p {
+  margin: 0.6rem 0 0;
+  color: var(--text-body);
+  max-width: 62ch;
+  line-height: 1.6;
+  font-size: 1.02rem;
+}
+
+/* Kicker — CapTech's uppercase section label pattern */
+.kicker {
+  margin: 0 0 0.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.68rem;
+  color: var(--teal);
+  font-weight: 700;
+}
+
+/* ─── People Grid ─── */
+
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+  gap: 1rem;
+}
+
+.person-card {
+  border: 1px solid rgba(0, 48, 87, 0.07);
+  border-radius: var(--radius-md);
+  background: var(--surface-warm);
+  padding: 1.4rem 1rem 1.15rem;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 240ms var(--ease-out), transform 240ms var(--ease);
+}
+
+.person-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.person-avatar {
+  width: 52px;
+  height: 52px;
+  margin: 0 auto 0.75rem;
+  border-radius: 50%;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.03em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.person-card h3 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.25;
+}
+
+.person-role {
+  margin: 0.25rem 0 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--teal);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.group-label {
+  margin: 1.25rem 0 0.5rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--teal);
+  padding: 0.3rem 0.85rem;
+  background: var(--teal-soft);
+  border-radius: 999px;
+  display: inline-block;
+}
+
+.group-label:first-child {
+  margin-top: 0;
+}
+
+/* ─── Slide Layouts ─── */
+
+.hero-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1.3fr 1fr;
+}
+
+.metric-grid,
+.card-grid,
+.pillar-grid,
+.compare-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.metric-grid {
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+}
+
+/* Cards — CapTech's clean card surface pattern */
+.metric,
+.card,
+.timeline-item,
+.compare-item,
+.quote-block {
+  border: 1px solid rgba(0, 48, 87, 0.07);
+  border-radius: var(--radius-md);
+  background: var(--surface-warm);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow 240ms var(--ease-out), transform 240ms var(--ease);
+}
+
+.metric:hover,
+.card:hover,
+.timeline-item:hover,
+.compare-item:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.metric strong {
+  display: block;
+  font-weight: 700;
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  letter-spacing: -0.02em;
+  color: var(--navy);
+  line-height: 1.15;
+}
+
+.card-grid,
+.pillar-grid {
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+
+.card h3,
+.compare-item h3,
+.timeline-item h3 {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.3;
+}
+
+.card p,
+.compare-item p,
+.timeline-item p,
+.metric span {
+  margin: 0.4rem 0 0;
+  color: var(--text-body);
+  line-height: 1.55;
+  font-size: 0.9rem;
+}
+
+/* Timeline — connected CapTech teal accent line */
+.timeline {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 2rem;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 1.6rem;
+  bottom: -0.65rem;
+  width: 2px;
+  background: rgba(0, 48, 87, 0.12);
+  border-radius: 1px;
+}
+
+.timeline-item:last-child::before {
+  display: none;
+}
+
+.timeline-item h3::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 1.4rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--teal);
+  box-shadow: 0 0 0 3px var(--teal-soft);
+}
+
+/* Compare — with CapTech partner highlight */
+.compare-grid {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.compare-item.partner {
+  border-color: var(--teal);
+  border-width: 2px;
+  background: linear-gradient(
+    150deg,
+    rgba(0, 163, 173, 0.05) 0%,
+    rgba(0, 48, 87, 0.03) 100%
+  );
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 0.7rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(0, 48, 87, 0.07);
+  color: var(--navy);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.compare-item.partner .tag {
+  background: var(--teal-glow);
+  color: #005f64;
+}
+
+/* ─── Speaker Notes ─── */
+
+.notes {
+  border-left: 3px solid var(--teal);
+  margin-top: 1.25rem;
+  padding: 0.7rem 0.9rem;
+  color: var(--text-body);
+  font-size: 0.86rem;
+  line-height: 1.55;
+  display: none;
+  background: var(--teal-soft);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.notes.visible {
+  display: block;
+}
+
+/* ─── Footer Navigation — CapTech CTA button style ─── */
+
+.stage-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.nav-btn {
+  flex: 1;
+  max-width: 200px;
+  border: none;
+  border-radius: 999px;
+  background: var(--navy);
+  color: var(--text-on-navy);
+  padding: 0.7rem 1.5rem;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.88rem;
+  cursor: pointer;
+  letter-spacing: 0.01em;
+  box-shadow: var(--shadow-sm);
+  transition: background 200ms var(--ease-out), transform 200ms var(--ease),
+    box-shadow 200ms var(--ease-out);
+}
+
+.nav-btn:hover:not(:disabled) {
+  background: var(--navy-mid);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.nav-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.nav-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+/* ─── Responsive ─── */
+
+@media (max-width: 980px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .control-panel {
+    border-bottom: 1px solid var(--divider-on-navy);
+    padding: 1.25rem 1.25rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stage {
+    padding: 1.25rem 1rem 1.25rem;
+  }
+
+  .stage-footer {
+    justify-content: stretch;
+  }
+
+  .nav-btn {
+    max-width: none;
+  }
+}
