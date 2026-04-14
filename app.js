@@ -1,12 +1,12 @@
-const presentations = {
-  "protolab": {
-    "title": "FS ProtoLab",
+var presentations = {
+  "innovationlab": {
+    "title": "FS InnovationLab",
     "context": "Audience: Account Executives",
     "slides": [
       {
         "type": "people",
-        "kicker": "Who Is FS ProtoLab",
-        "title": "Meet your FS ProtoLab Team!",
+        "kicker": "Who We Are",
+        "title": "Meet your FS InnovationLab Team!",
         "body": "The team responsible for designing and delivering FS prototypes. We bring expertise across prototyping, design, data, systems integration, and customer experience to produce high-impact, insight-driven solutions.",
         "groups": [
           {
@@ -21,7 +21,7 @@ const presentations = {
             ]
           },
           {
-            "label": "Executive Sponsors",
+            "label": "Practice Area Liaisons",
             "members": [
               { "name": "Jai Oberoi", "role": "Data Liaison", "photo": "photos/7-Jay.jpg" },
               { "name": "Hannah Keel", "role": "SI Liaison", "photo": "photos/8-Keel.jpg" },
@@ -32,95 +32,107 @@ const presentations = {
         "notes": "Introduce the team by name. Highlight cross-practice liaison coverage across Data, SI, and CX."
       },
       {
-        "type": "hero",
-        "kicker": "What Is FS ProtoLab",
+        "type": "split-showcase",
+        "kicker": "What We Do",
+        "title": "Two ways we drive impact",
+        "body": "Every engagement follows one of two paths \u2014 each tailored to the problem at hand.",
+        "tracks": [
+          {
+            "label": "Research",
+            "accent": "teal",
+            "icon": "research-mgnifying-glass",
+            "headline": "Deep Dive & Analysis",
+            "example": "Payments deep dive and analysis",
+            "description": "Entirely AI-assisted research that dives deep into a domain, forms a clear point of view, and delivers reusable frameworks. The output is insight, not code.",
+            "capabilities": ["AI-Assisted Analysis", "POV Formation", "Framework Design"]
+          },
+          {
+            "label": "Prototypes",
+            "accent": "blue",
+            "icon": "software-engineering",
+            "headline": "Interactive Demos",
+            "example": "Wealth Advisory Portal",
+            "description": "Real, running applications built with production-quality code and curated data. Interactive demos that prospects can touch, explore, and react to in real time.",
+            "capabilities": ["Real Code", "Curated Data", "Live Demos"],
+            "demoUrl": "http://localhost:4173"
+          }
+        ],
+        "notes": "Research is entirely AI-powered analysis. Prototypes are real running code. The wealth prototype is a live example."
+      },
+      {
+        "type": "mission-timeline",
+        "kicker": "How We Build",
         "title": "We help AEs meet customers with a clear, compelling point of view.",
-        "body": "The FS ProtoLab is a rapid prototyping team that partners with Financial Services to strengthen sales engagement. We create high-fidelity, actionable prototypes that surface meaningful solutions and drive momentum.",
+        "body": "The FS InnovationLab is a rapid prototyping team that partners with Financial Services to strengthen sales engagement. We create high-fidelity, actionable prototypes that surface meaningful solutions and drive momentum.",
         "metrics": [
           { "value": "Real Code", "label": "fully interactive prototypes", "icon": "software-engineering" },
           { "value": "Curated Data", "label": "crafted to tell any story", "icon": "data-flow" },
           { "value": "1-Week Sprints", "label": "iterative delivery cadence", "icon": "agile-sprint" }
         ],
-        "cards": [
-          {
-            "title": "Targeted Outcomes",
-            "body": "Clear value storytelling, stronger differentiation in competitive deals, more confident internal champions, faster prospect alignment, and higher conversion rates.",
-            "icon": "target-mission"
-          },
-          {
-            "title": "How It Works",
-            "body": "AM teams identify needs \u2192 submit a request \u2192 AE team reviews & prioritizes \u2192 ProtoLab solicits requirements \u2192 we build & iterate collaboratively \u2192 AM team pitches to client.",
-            "icon": "rocket-launch"
-          }
-        ],
-        "notes": "Key message: we build interactive, real-code prototypes using thoughtfully crafted data, so the value is clear and the decision is obvious."
-      },
-      {
-        "type": "h-timeline",
-        "kicker": "Delivery Model",
-        "title": "A delivery model to get us started.",
-        "body": "We iterate in 1-week sprints. Responsibilities are shared across ProtoLab, AM teams, and the eventual project team.",
+        "outcome": {
+          "title": "Targeted Outcomes",
+          "body": "Clear value storytelling, stronger differentiation in competitive deals, more confident internal champions, faster prospect alignment, and higher conversion rates.",
+          "icon": "target-mission"
+        },
+        "lanes": ["AE / AM", "InnovationLab"],
         "steps": [
           {
-            "title": "Intake & De-Duplication",
-            "body": "Identify opportunities to WOW prospects with a prototype, validate against existing work to avoid duplication, and share with Scott, Emerson, and Nathan."
+            "title": "Intake",
+            "responsibilities": [
+              "Identify opportunities to WOW prospects with a prototype",
+              "Receive intake, validate against existing work, de-duplicate"
+            ]
           },
           {
             "title": "Review & Prioritize",
-            "body": "Prioritize prototype opportunities based on opportunity value and deadline. We partner with AEs when tradeoff decisions need to be made."
+            "responsibilities": [
+              "Articulate problem statement, success criteria, and timeline",
+              "Prioritize based on opportunity value and delivery feasibility"
+            ]
           },
           {
             "title": "Build",
-            "body": "Build a convincing, resilient prototype with realistic data and a smooth narrative flow. Collaborate with ProtoLab analysts and technical liaisons."
+            "responsibilities": [
+              "Share tooling details, environments, and constraints",
+              "Build a convincing prototype with realistic data"
+            ]
           },
           {
-            "title": "Pitch Preparation",
-            "body": "Prepare any non-prototype materials required to support the pitch. ProtoLab team is happy to demo the prototype if helpful."
+            "title": "Pitch Prep",
+            "responsibilities": [
+              "Craft the value story and produce a Requirements Brief",
+              "Prepare demo assets and rehearse the prototype walkthrough"
+            ]
           },
           {
             "title": "Pitch",
-            "body": "Present and wow the prospect. ProtoLab team can join to support the demo of the prototype."
-          },
-          {
-            "title": "Productize",
-            "body": "If a client shows interest, partner with leaders across SI, D&A, MC, and CX to identify and stand up a delivery team to productize the prototype."
+            "responsibilities": [
+              "Orchestrate the client meeting and lead the conversation",
+              "Join to support and demo the prototype"
+            ]
           }
         ],
-        "notes": "Walk through the end-to-end flow. Emphasize that ProtoLab handles the build, but this is a true partnership with the AM team throughout."
+        "notes": "Key message: we build interactive, real-code prototypes using thoughtfully crafted data. Walk through the delivery model \u2014 InnovationLab handles the build, but this is a true partnership with AE and AM teams throughout."
       },
       {
-        "type": "cta",
-        "kicker": "Ideation",
-        "title": "What should we build together?",
-        "body": "We want to partner with you to identify prototypes we can pilot. Ideally a prototype would be a direct response to a customer need and have some flexibility in delivery timeline. To help us brainstorm:",
-        "items": [
-          {
-            "title": "Identify Executive Tensions",
-            "body": "Start with what your contacts are directly accountable for but lack clear visibility, confidence, or speed to manage effectively. These tensions often show up as hesitation, escalation, or repeated discussion without resolution.",
-            "icon": "gauge-meter-score"
-          },
-          {
-            "title": "Surface Blind Spots",
-            "body": "Look for areas where leaders believe they understand what is happening, but the reality is fragmented or inconsistent across teams. These gaps only become visible when something breaks.",
-            "icon": "research-mgnifying-glass"
-          },
-          {
-            "title": "Shift the Perspective",
-            "body": "Consider whether the opportunity is not improving how a problem is being solved, but reframing what problem is being solved in the first place. A different lens can immediately change how decisions are made.",
-            "icon": "camera-views"
-          },
-          {
-            "title": "Compress Complexity",
-            "body": "Identify situations that currently require multiple meetings, long decks, or deep tribal knowledge to understand. Imagine what could be made clear in a single interactive view.",
-            "icon": "data-filter"
-          },
-          {
-            "title": "Create Conversation Pull",
-            "body": "A strong prototype should naturally prompt follow-up questions and invite exploration. The goal is not completeness, but momentum toward a deeper conversation about what is possible.",
-            "icon": "communication-quote"
-          }
+        "type": "live-demo",
+        "kicker": "Art of the Possible",
+        "title": "Wealth Advisory Portal",
+        "body": "A fully interactive AI-powered wealth advisor dashboard, built in a 1-week sprint with curated data.",
+        "demoUrl": "http://localhost:4173",
+        "stats": [
+          { "value": "5", "label": "Client Profiles" },
+          { "value": "Live", "label": "Market Data" },
+          { "value": "AI", "label": "Powered Insights" }
         ],
-        "notes": "This is the interactive discussion slide. Invite the audience to think out loud and brainstorm real client opportunities."
+        "notes": "The prototype loads live. Scroll through to show the dashboard, client profiles, and AI-powered insights."
+      },
+      {
+        "type": "simple-cta",
+        "kicker": "Let\u2019s Build",
+        "title": "What should we build together?",
+        "body": "Bring us a customer challenge \u2014 we\u2019ll bring a prototype.",
+        "notes": "Open the floor. Invite the audience to brainstorm real client opportunities."
       }
     ]
   },
@@ -171,14 +183,17 @@ function renderIcon(name) {
   if (!name) return '';
   var svg = iconCache[name];
   if (svg) return '<div class="hero-card__icon">' + svg + '</div>';
-  return '';
+  return '<div class="hero-card__icon"><img src="icons/' + name + '.svg" alt="" /></div>';
 }
 
 var appState = {
-  currentDeckKey: "protolab",
+  currentDeckKey: "innovationlab",
   currentSlide: 0,
   showNotes: false
 };
+
+var previousSlideIndex = -1;
+var autoScrollTimer = null;
 
 var refs = {
   deckSelect: document.getElementById("deck-select"),
@@ -242,89 +257,36 @@ function timeline(steps) {
     }).join("") + '</div>';
 }
 
-function hTimeline(steps) {
-  steps = steps || [];
+function hTimeline(slide) {
+  var steps = slide.steps || [];
+  var lanes = slide.lanes || ["AE / AM", "InnovationLab"];
   var count = steps.length;
-  var pad = function(n) { return n < 10 ? '0' + n : '' + n; };
 
-  // All nodes on a center line. Text alternates: below (even index), above (odd index).
-  // Text sits inside the arc that curves in that direction.
-  var cols = steps.map(function(step, i) {
-    var contentBelow = i % 2 === 0;
-    var block = '<div class="htl-block">' +
-      '<h3>' + step.title + '</h3>' +
-      '<p>' + step.body + '</p>' +
-    '</div>';
-    return '<div class="htl-col">' +
-      '<div class="htl-above">' + (!contentBelow ? block : '') + '</div>' +
-      '<div class="htl-node"><span>' + pad(i + 1) + '</span></div>' +
-      '<div class="htl-below">' + (contentBelow ? block : '') + '</div>' +
-    '</div>';
-  }).join("");
+  var headerCells = '<div class="swim-corner"></div>' +
+    steps.map(function(step, i) {
+      return '<div class="swim-step-header">' +
+        '<span class="swim-num">' + (i + 1) + '</span>' +
+        '<span class="swim-step-title">' + step.title + '</span>' +
+      '</div>';
+    }).join('');
 
-  return '<div class="htl">' +
-    '<svg class="htl-wave"></svg>' +
-    '<div class="htl-grid" style="--htl-cols:' + count + '">' + cols + '</div>' +
+  var laneRows = lanes.map(function(lane, laneIdx) {
+    var cells = '<div class="swim-lane-label"><span>' + lane + '</span></div>' +
+      steps.map(function(step) {
+        var text = step.responsibilities[laneIdx] || '';
+        return '<div class="swim-cell">' +
+          '<p>' + text + '</p>' +
+        '</div>';
+      }).join('');
+    return cells;
+  }).join('');
+
+  return '<div class="swim-lanes" style="--swim-cols:' + count + '">' +
+    headerCells + laneRows +
   '</div>';
 }
 
-/* Draw dashed half-rounded-rectangle wave connecting through nodes */
-function drawTimelineWave() {
-  var svg = document.querySelector('.htl-wave');
-  if (!svg) return;
-
-  var nodeEls = document.querySelectorAll('.htl-node');
-  if (nodeEls.length < 2) return;
-
-  var htl = svg.closest('.htl');
-  var htlRect = htl.getBoundingClientRect();
-
-  // Measure node center x positions
-  var pts = [];
-  for (var i = 0; i < nodeEls.length; i++) {
-    var r = nodeEls[i].getBoundingClientRect();
-    pts.push(r.left + r.width / 2 - htlRect.left);
-  }
-
-  var nodeR = nodeEls[0].querySelector('span').offsetWidth / 2;
-  var cy = nodeEls[0].getBoundingClientRect().top +
-           nodeEls[0].getBoundingClientRect().height / 2 - htlRect.top;
-
-  var spaceAbove = cy;
-  var spaceBelow = htlRect.height - cy;
-  var h = Math.min(spaceAbove, spaceBelow) * 0.78;
-  var cr = 20;
-
-  // Start at node 1 center
-  var d = 'M ' + pts[0] + ' ' + cy;
-
-  for (var i = 0; i < pts.length - 1; i++) {
-    var x1 = pts[i];
-    var x2 = pts[i + 1];
-    var goUp = (i % 2 === 0);
-
-    if (goUp) {
-      var top = cy - h;
-      d += ' L ' + x1 + ' ' + (top + cr);
-      d += ' Q ' + x1 + ' ' + top + ', ' + (x1 + cr) + ' ' + top;
-      d += ' L ' + (x2 - cr) + ' ' + top;
-      d += ' Q ' + x2 + ' ' + top + ', ' + x2 + ' ' + (top + cr);
-      d += ' L ' + x2 + ' ' + cy;
-    } else {
-      var bot = cy + h;
-      d += ' L ' + x1 + ' ' + (bot - cr);
-      d += ' Q ' + x1 + ' ' + bot + ', ' + (x1 + cr) + ' ' + bot;
-      d += ' L ' + (x2 - cr) + ' ' + bot;
-      d += ' Q ' + x2 + ' ' + bot + ', ' + x2 + ' ' + (bot - cr);
-      d += ' L ' + x2 + ' ' + cy;
-    }
-  }
-
-  d += ' L ' + (pts[pts.length - 1] + nodeR + 4) + ' ' + cy;
-
-  svg.setAttribute('viewBox', '0 0 ' + htlRect.width + ' ' + htlRect.height);
-  svg.innerHTML = '<path class="htl-wave-path" d="' + d + '" fill="none" stroke="#bbb" stroke-width="2" stroke-dasharray="8 5"/>';
-}
+function drawTimelineWave() {}
 
 function compare(left, right) {
   return '<div class="compare-grid">' +
@@ -347,7 +309,7 @@ function peopleGrid(slide) {
               '<img class="person-avatar person-photo" src="' + m.photo + '" alt="' + m.name + '">' +
             '</div>'
           : '<div class="person-avatar">' + initials + '</div>';
-        return '<article class="person-card">' +
+        return '<article class="person-card tilt-card">' +
           avatar +
           '<h3>' + m.name + '</h3>' +
           '<p class="person-role">' + m.role + '</p></article>';
@@ -356,45 +318,130 @@ function peopleGrid(slide) {
   }).join("");
 }
 
+/* ─── New Slide Renderers ─── */
+
+function splitShowcase(slide) {
+  var tracksHtml = (slide.tracks || []).map(function(track) {
+    var icon = renderIcon(track.icon);
+    var capsHtml = (track.capabilities || []).map(function(c) {
+      return '<span class="showcase-tag">' + c + '</span>';
+    }).join('');
+    var demoBtn = track.demoUrl
+      ? '<button class="demo-launch-btn" onclick="openDemo(\'' + track.demoUrl + '\', \'' + track.headline + '\')" type="button">Launch Demo &rarr;</button>'
+      : '';
+    return '<div class="showcase-panel tilt-card" data-accent="' + (track.accent || 'blue') + '">' +
+      '<div class="showcase-panel__header">' +
+        icon +
+        '<span class="showcase-label">' + track.label + '</span>' +
+      '</div>' +
+      '<h3>' + track.headline + '</h3>' +
+      '<p class="showcase-example">e.g. ' + track.example + '</p>' +
+      '<p class="showcase-desc">' + track.description + '</p>' +
+      '<div class="showcase-caps">' + capsHtml + '</div>' +
+      demoBtn +
+    '</div>';
+  }).join('');
+
+  return '<div class="split-showcase">' +
+    '<div class="split-showcase__header">' +
+      '<p class="kicker">' + (slide.kicker || '') + '</p>' +
+      '<h2>' + slide.title + '</h2>' +
+      '<p>' + (slide.body || '') + '</p>' +
+    '</div>' +
+    '<div class="split-showcase__panels">' + tracksHtml + '</div>' +
+  '</div>';
+}
+
+function liveDemo(slide) {
+  var statsHtml = (slide.stats || []).map(function(s) {
+    return '<div class="demo-stat"><strong>' + s.value + '</strong><span>' + s.label + '</span></div>';
+  }).join('');
+
+  return '<div class="live-demo">' +
+    '<div class="live-demo__info">' +
+      '<p class="kicker">' + (slide.kicker || '') + '</p>' +
+      '<h2>' + slide.title + '</h2>' +
+      '<p>' + (slide.body || '') + '</p>' +
+      '<div class="demo-stats">' + statsHtml + '</div>' +
+    '</div>' +
+    '<div class="live-demo__frame">' +
+      '<div class="demo-browser">' +
+        '<div class="demo-browser__bar"><span></span><span></span><span></span></div>' +
+        '<iframe class="live-demo__iframe" src="' + (slide.demoUrl || 'about:blank') + '" title="Live Demo"></iframe>' +
+      '</div>' +
+    '</div>' +
+  '</div>';
+}
+
+function simpleCta(slide) {
+  return '<div class="simple-cta">' +
+    '<div class="simple-cta__icon">' + loadIcon('rocket-launch') + '</div>' +
+    '<p class="kicker">' + (slide.kicker || '') + '</p>' +
+    '<h2>' + slide.title + '</h2>' +
+    '<p>' + (slide.body || '') + '</p>' +
+  '</div>';
+}
+
 function slideBody(slide) {
   switch (slide.type) {
+    case "mission-timeline":
+      var metrics = slide.metrics || [];
+      var metricsHtml = metrics.map(function(m) {
+        return '<div class="mt-metric">' + renderIcon(m.icon) + '<strong>' + m.value + '</strong><span>' + m.label + '</span></div>';
+      }).join("");
+      var outcomeHtml = '';
+      if (slide.outcome) {
+        outcomeHtml = '<div class="mt-outcome tilt-card">' + renderIcon(slide.outcome.icon) +
+          '<div><strong>' + slide.outcome.title + '</strong><span>' + slide.outcome.body + '</span></div></div>';
+      }
+      var stepsHtml = hTimeline(slide);
+      return '<div class="mission-timeline">' +
+        '<div class="mt-top">' +
+          '<div class="mt-mission">' +
+            '<p class="kicker">' + (slide.kicker || '') + '</p>' +
+            '<h2>' + slide.title + '</h2>' +
+            '<p>' + (slide.body || '') + '</p>' +
+            '<div class="mt-metrics">' + metricsHtml + '</div>' +
+          '</div>' +
+          outcomeHtml +
+        '</div>' +
+        '<div class="mt-divider"></div>' +
+        '<div class="mt-timeline">' + stepsHtml + '</div>' +
+      '</div>';
     case "hero":
       var metrics = slide.metrics || [];
       var cards = slide.cards || [];
-      var row1 = metrics.slice(0, 2).map(function(m) {
-        return '<article class="hero-card">' + renderIcon(m.icon) + '<div class="hero-card__text"><strong>' + m.value + '</strong><span>' + m.label + '</span></div></article>';
+      var metricsHtml = metrics.map(function(m) {
+        return '<article class="hero-metric">' + renderIcon(m.icon) + '<div class="hero-metric__text"><strong>' + m.value + '</strong><span>' + m.label + '</span></div></article>';
       }).join("");
-      var lastMetric = metrics.slice(2).map(function(m) {
-        return '<article class="hero-card">' + renderIcon(m.icon) + '<div class="hero-card__text"><strong>' + m.value + '</strong><span>' + m.label + '</span></div></article>';
-      }).join("");
-      var firstCard = cards.slice(0, 1).map(function(c) {
+      var cardsHtml = cards.map(function(c) {
         return '<article class="hero-card">' + renderIcon(c.icon) + '<div class="hero-card__text"><h3>' + c.title + '</h3><p>' + c.body + '</p></div></article>';
       }).join("");
-      var row3 = cards.slice(1).map(function(c) {
-        return '<article class="hero-card">' + renderIcon(c.icon) + '<div class="hero-card__text"><h3>' + c.title + '</h3><p>' + c.body + '</p></article>';
-      }).join("");
-      return '<div class="hero-split">' +
-        '<div class="hero-split__left">' +
-          renderIcon('innovation-lightning') +
-          '<div class="hero-card__text">' +
+      return '<div class="hero-stack">' +
+        '<div class="hero-stack__banner">' +
+          '<div class="hero-stack__icon">' + loadIcon('innovation-lightning') + '</div>' +
+          '<div class="hero-stack__text">' +
             '<p class="kicker">' + (slide.kicker || '') + '</p>' +
             '<h2>' + slide.title + '</h2>' +
             '<p>' + (slide.body || '') + '</p>' +
           '</div>' +
         '</div>' +
-        '<div class="hero-split__right">' +
-          '<div class="hero-split__row2">' + row1 + '</div>' +
-          '<div class="hero-split__row2">' + lastMetric + firstCard + '</div>' +
-          '<div class="hero-split__row1">' + row3 + '</div>' +
-        '</div>' +
+        '<div class="hero-stack__metrics">' + metricsHtml + '</div>' +
+        '<div class="hero-stack__cards">' + cardsHtml + '</div>' +
       '</div>';
+    case "split-showcase":
+      return splitShowcase(slide);
+    case "live-demo":
+      return liveDemo(slide);
+    case "simple-cta":
+      return simpleCta(slide);
     case "cards":
     case "cta":
       return cardsGrid(slide.items);
     case "timeline":
       return timeline(slide.steps);
     case "h-timeline":
-      return hTimeline(slide.steps);
+      return hTimeline(slide);
     case "compare":
       return compare(slide.left, slide.right);
     case "people":
@@ -407,23 +454,50 @@ function slideBody(slide) {
 function renderCurrentSlide() {
   var deck = presentations[appState.currentDeckKey];
   var slide = deck.slides[appState.currentSlide];
+  var slideChanged = previousSlideIndex !== appState.currentSlide;
+  var direction = appState.currentSlide >= previousSlideIndex ? 1 : -1;
+  if (previousSlideIndex === -1) direction = 1;
+  previousSlideIndex = appState.currentSlide;
+
+  stopAutoScroll();
+
   refs.deckContext.textContent = deck.title + " | " + deck.context;
   refs.slideCounter.textContent = "Slide " + (appState.currentSlide + 1) + " of " + deck.slides.length;
   refs.progressFill.style.width = ((appState.currentSlide + 1) / deck.slides.length * 100) + "%";
+
+  refs.slideStage.style.setProperty('--slide-dir', direction);
+  refs.slideStage.setAttribute('data-slide-type', slide.type);
+
   var notesClass = appState.showNotes ? "notes visible" : "notes";
-  var headerHtml = slide.type === "hero" ? '' :
+  var noHeader = ["hero", "mission-timeline", "split-showcase", "live-demo", "simple-cta"];
+  var headerHtml = noHeader.indexOf(slide.type) === -1 ?
     '<header class="slide-header">' +
     '<p class="kicker">' + (slide.kicker || "") + '</p>' +
     '<h2>' + slide.title + '</h2>' +
-    '<p>' + (slide.body || "") + '</p></header>';
+    '<p>' + (slide.body || "") + '</p></header>' : '';
+
   refs.slideStage.innerHTML =
     '<article class="slide-surface">' + headerHtml +
     slideBody(slide) +
     (slide.notes ? '<aside class="' + notesClass + '"><strong>Speaker note:</strong> ' + slide.notes + '</aside>' : '') +
     '</article>';
+
   refs.prevBtn.disabled = appState.currentSlide === 0;
   refs.nextBtn.disabled = appState.currentSlide === deck.slides.length - 1;
   renderAgenda(deck);
+
+  if (slideChanged) {
+    if (slide.type === "split-showcase" || slide.type === "mission-timeline") {
+      var h2 = refs.slideStage.querySelector('h2');
+      if (h2) typeText(h2, h2.textContent);
+    }
+    if (slide.type === "live-demo") {
+      var iframe = refs.slideStage.querySelector('.live-demo__iframe');
+      if (iframe) startAutoScroll(iframe);
+    }
+    initTiltCards();
+  }
+
   requestAnimationFrame(drawTimelineWave);
 }
 
@@ -437,9 +511,90 @@ function moveSlide(dir) {
   goToSlide(appState.currentSlide + dir);
 }
 
+/* ─── Demo Modal ─── */
+
+function openDemo(url, title) {
+  var modal = document.getElementById('demo-modal');
+  var iframe = document.getElementById('demo-iframe');
+  var titleEl = document.getElementById('demo-title');
+  if (!modal || !iframe) return;
+  iframe.src = url;
+  if (titleEl) titleEl.textContent = title || 'Live Demo';
+  modal.classList.add('open');
+}
+
+function closeDemo() {
+  var modal = document.getElementById('demo-modal');
+  var iframe = document.getElementById('demo-iframe');
+  if (!modal) return;
+  modal.classList.remove('open');
+  if (iframe) iframe.src = 'about:blank';
+}
+
+/* ─── 3D Card Tilt ─── */
+
+function initTiltCards() {
+  var cards = document.querySelectorAll('.tilt-card');
+  cards.forEach(function(card) {
+    card.addEventListener('mousemove', function(e) {
+      var rect = card.getBoundingClientRect();
+      var x = (e.clientX - rect.left) / rect.width - 0.5;
+      var y = (e.clientY - rect.top) / rect.height - 0.5;
+      card.style.transform = 'perspective(800px) rotateY(' + (x * 8) + 'deg) rotateX(' + (-y * 8) + 'deg) translateZ(4px)';
+    });
+    card.addEventListener('mouseleave', function() {
+      card.style.transform = '';
+    });
+  });
+}
+
+/* ─── Typed Text ─── */
+
+function typeText(element, text) {
+  element.textContent = '';
+  element.classList.add('typing');
+  var i = 0;
+  var timer = setInterval(function() {
+    element.textContent += text[i];
+    i++;
+    if (i >= text.length) {
+      clearInterval(timer);
+      element.classList.remove('typing');
+    }
+  }, 30);
+}
+
+/* ─── Auto-Scroll (live-demo iframe) ─── */
+
+function startAutoScroll(iframe) {
+  stopAutoScroll();
+  iframe.addEventListener('load', function onLoad() {
+    iframe.removeEventListener('load', onLoad);
+    var scrollPos = 0;
+    function tick() {
+      scrollPos += 0.5;
+      try {
+        iframe.contentWindow.scrollTo(0, scrollPos);
+      } catch (e) { /* cross-origin */ }
+      autoScrollTimer = requestAnimationFrame(tick);
+    }
+    autoScrollTimer = requestAnimationFrame(tick);
+  });
+}
+
+function stopAutoScroll() {
+  if (autoScrollTimer) {
+    cancelAnimationFrame(autoScrollTimer);
+    autoScrollTimer = null;
+  }
+}
+
+/* ─── Event Listeners ─── */
+
 refs.deckSelect.addEventListener("change", function(e) {
   appState.currentDeckKey = e.target.value;
   appState.currentSlide = 0;
+  previousSlideIndex = -1;
   renderCurrentSlide();
 });
 
@@ -461,7 +616,29 @@ refs.notesToggle.addEventListener("click", function() {
 document.addEventListener("keydown", function(e) {
   if (e.key === "ArrowRight") moveSlide(1);
   if (e.key === "ArrowLeft") moveSlide(-1);
+  if (e.key === "Escape") closeDemo();
 });
+
+var demoModal = document.getElementById('demo-modal');
+if (demoModal) {
+  demoModal.addEventListener('click', function(e) {
+    if (e.target === e.currentTarget) closeDemo();
+  });
+  var closeBtn = document.getElementById('demo-close-btn');
+  if (closeBtn) closeBtn.addEventListener('click', closeDemo);
+}
+
+/* ─── Parallax ─── */
+
+refs.slideStage.addEventListener('mousemove', function(e) {
+  var rect = refs.slideStage.getBoundingClientRect();
+  var x = (e.clientX - rect.left) / rect.width - 0.5;
+  var y = (e.clientY - rect.top) / rect.height - 0.5;
+  refs.slideStage.style.setProperty('--parallax-x', (x * 10) + 'px');
+  refs.slideStage.style.setProperty('--parallax-y', (y * 5) + 'px');
+});
+
+/* ─── Init ─── */
 
 initDeckSelect();
 renderCurrentSlide();

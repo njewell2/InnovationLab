@@ -10,7 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=87" />
+    <link rel="stylesheet" href="styles.css?v=100" />
   </head>
   <body>
     <div class="app-shell">
@@ -55,6 +55,17 @@
           <button id="next-btn" class="nav-btn" type="button">Next</button>
         </footer>
       </main>
+    </div>
+
+    <!-- Demo Modal Overlay -->
+    <div class="demo-overlay" id="demo-modal">
+      <div class="demo-frame">
+        <div class="demo-header">
+          <span class="demo-title" id="demo-title">Live Demo</span>
+          <button class="demo-close" id="demo-close-btn" type="button">&times;</button>
+        </div>
+        <iframe id="demo-iframe" src="about:blank" allow="clipboard-read; clipboard-write"></iframe>
+      </div>
     </div>
 
     <script src="app.js" defer></script>

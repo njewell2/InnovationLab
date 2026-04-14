@@ -5,7 +5,7 @@ A reusable, browser-based presentation interface designed to replace static Powe
 ## What this includes
 
 - A reusable slide engine with multiple slide types (`hero`, `cards`, `timeline`, `compare`, `cta`)
-- A complete ProtoLab deck for account executives
+- A complete InnovationLab deck for account executives
 - A starter `template` deck that can be copied for future topics
 - Speaker notes toggle for presenter mode
 - Keyboard navigation (`Left` and `Right` arrows)
